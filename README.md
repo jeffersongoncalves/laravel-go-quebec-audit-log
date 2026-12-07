@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-audit-log?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 makes the enterprise responsible for the personal information it holds (s. 3.1) and requires security measures reasonable for its sensitivity (s. 10). This module keeps an audit trail for [Laravel for Go](https://go.laravel.com): who viewed, changed, deleted or anonymized personal information. Column names only, never values; append-only and hash-chained in the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's `privacy_audit_logs`, so `quebec:audit-verify` finds an entry altered, removed from the middle or inserted. The columns are those declared on [laravel-go-quebec](https://github.com/jeffersongoncalves/laravel-go-quebec).
 
 Go port of [jeffersongoncalves/laravel-quebec-audit-log](https://github.com/jeffersongoncalves/laravel-quebec-audit-log).
